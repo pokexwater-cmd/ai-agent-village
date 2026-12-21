@@ -5,7 +5,8 @@ Designed to be called repeatedly (e.g. by GitHub Actions on a
 schedule). Each run: reads world.txt + memory.txt, asks the model what
 the agent does next, writes the result back into both files.
 
-Set OPENROUTER_API_KEY as an environment variable / GitHub secret.
+Set OPENROUTER_API_KEY as an environment variable / GitHub secret
+(this variable name is reused, but its value should now be your Groq key).
 """
 
 import os
@@ -13,8 +14,8 @@ import requests
 
 WORLD_FILE = "world.txt"
 MEMORY_FILE = "memory.txt"
-MODEL = "z-ai/glm-5.3:free"  # a free OpenRouter model  # a free OpenRouter model
-API_URL = "https://openrouter.ai/api/v1/chat/completions"
+MODEL = "llama-3.3-70b-versatile"  # a free Groq model
+API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 SYSTEM_PROMPT = """You are an autonomous agent living inside a text world.
 Each turn you are shown the current world state and your own memory of
