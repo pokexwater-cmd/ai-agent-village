@@ -13,7 +13,7 @@ import requests
 
 WORLD_FILE = "world.txt"
 MEMORY_FILE = "memory.txt"
-MODEL = "meta-llama/llama-3.3-70b-instruct:free"  # a free OpenRouter model
+MODEL = "z-ai/glm-5.3:free"  # a free OpenRouter model  # a free OpenRouter model
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 SYSTEM_PROMPT = """You are an autonomous agent living inside a text world.
