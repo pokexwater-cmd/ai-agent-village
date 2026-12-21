@@ -14,7 +14,7 @@ import requests
 
 WORLD_FILE = "world.txt"
 MEMORY_FILE = "memory.txt"
-MODEL = "llama-3.3-70b-versatile"  # a free Groq model
+MODEL = "openai/gpt-oss-120b"  # a free Groq model
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 SYSTEM_PROMPT = """You are an autonomous agent living inside a text world.
